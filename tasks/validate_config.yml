@@ -43,6 +43,7 @@
       with_items:
         - { "name": "cinny_container_labels_traefik_hostname", when: true }
         - { "name": "cinny_container_labels_traefik_path_prefix", when: true }
+        - { "name": "cinny_container_labels_traefik_middleware_basic_auth_users", when: "{{ cinny_container_labels_traefik_middleware_basic_auth_enabled }}" }
         - { "name": "cinny_container_labels_traefik_compression_middleware_name", when: "{{ cinny_container_labels_traefik_compression_middleware_enabled }}" }
 
     - name: Fail if cinny_container_labels_traefik_path_prefix is different than /
